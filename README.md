@@ -1,7 +1,7 @@
 ## 🔬 Programming Languages & Tools
 <p align="center">
   <a target="_blank" href="https://github.com/Pelmeni6">
-    <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode,linux,latex" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode,linux,windows,latex" alt="Tech stack" />
   </a>
 </p>
 

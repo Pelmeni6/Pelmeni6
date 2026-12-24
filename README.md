@@ -1,44 +1,49 @@
+## 🔬 Programming Languages & Tools
+<p align="center">
+  <a target="_blank" href="https://github.com/Pelmeni6">
+    <img src="https://skillicons.dev/icons?i=html,css,py,cpp,git,vscode,windows,ubuntu&perline=7" />
+  </a>
+</p>
 
+## **📊 Github Stats**
+<div align="center">
+  <a target="_blank" href="https://github.com/Pelmeni6">
+    <img width="48%" src="https://streak-stats.demolab.com/?user=Pelmeni6&theme=react&hide_border=true&background=%230D1117"/>
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Pelmeni6&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact"/>
+  </a>
+</div>
 
-<!-- STATS:START -->
-_Обновлено: 2026-12-24 09:54 UTC · Окно коммитов: 90 дн. · Приватных репозиториев: 3_
+## 🍀 Github Commits
+<div align="center">
+  <a target="_blank" href="https://github.com/Pelmeni6">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pelmeni6/Pelmeni6/output/github-contribution-grid-snake-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pelmeni6/Pelmeni6/output/github-contribution-grid-snake.svg">
+      <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Pelmeni6/Pelmeni6/output/github-contribution-grid-snake.svg">
+    </picture>
+  </a>
+</div>
 
-| Репозитории | Звёзды | Форки | Открытые Issues/PR | Коммиты |
-| :---: | :---: | :---: | :---: | :---: |
-| 6 | 4 | 1 | 0 | 146 |
-
-### Языки программирования
-
-| Язык | Доля | График |
-| --- | ---: | --- |
-| C++ | 44.3% | `███████░░░░░░░░░` |
-| TypeScript | 19.8% | `███░░░░░░░░░░░░░` |
-| Python | 19.8% | `███░░░░░░░░░░░░░` |
-| CSS | 6.0% | `█░░░░░░░░░░░░░░░` |
-| Swift | 5.6% | `█░░░░░░░░░░░░░░░` |
-| JavaScript | 3.2% | `█░░░░░░░░░░░░░░░` |
-| HTML | 1.3% | `░░░░░░░░░░░░░░░░` |
-| Batchfile | 0.1% | `░░░░░░░░░░░░░░░░` |
-
-### Коммиты по дням недели (90 дн.)
-
-| День | Коммиты | Активность |
-| --- | ---: | --- |
-| Пн | 17 | `████████░░░░` |
-| Вт | 22 | `██████████░░` |
-| Ср | 25 | `███████████░` |
-| Чт | 27 | `████████████` |
-| Пт | 5 | `██░░░░░░░░░░` |
-| Сб | 26 | `████████████` |
-| Вс | 24 | `███████████░` |
-
-### Самые активные репозитории (90 дн.)
-
-| Репозиторий | Коммиты |
-| --- | ---: |
-| [Pelmeni6/CP_Problems](https://github.com/Pelmeni6/CP_Problems) | 120 |
-| [Pelmeni6/AMIR_Cyber](https://github.com/Pelmeni6/AMIR_Cyber) | 19 |
-| [Pelmeni6/Pelmeni6](https://github.com/Pelmeni6/Pelmeni6) | 6 |
-| [Pelmeni6/CF_Wrapped](https://github.com/Pelmeni6/CF_Wrapped) | 1 |
-| [Pelmeni6/invoker_macro](https://github.com/Pelmeni6/invoker_macro) | 0 |
-<!-- STATS:END -->
+## 📫 Contact & Counter :3
+<div align="center">
+  <table>
+    <tr>
+      <td style="vertical-align: middle;">
+        <div>
+          <a target="_blank" href="https://github.com/Pelmeni6"><img src="https://skillicons.dev/icons?i=github&perline=8" alt="GitHub"></a>
+          <a target="_blank" href="https://discord.com/users/ВАШ_DISCORD_ID"><img src="https://skillicons.dev/icons?i=discord&perline=8" alt="Discord"></a>
+        </div>
+        <div>
+          <a target="_blank" href="mailto:ВАШ_EMAIL@example.com"><img src="https://skillicons.dev/icons?i=gmail&perline=8" alt="Gmail"></a>
+          <a target="_blank" href="https://linkedin.com/in/ВАШ_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin&perline=8" alt="LinkedIn"></a>
+        </div>
+      </td>
+      <td style="vertical-align: middle; text-align: center;">
+        <img width="320" src="https://count.getloli.com/get/@Pelmeni6?theme=rule34" alt="Visitor counter">
+      </td>
+      <td style="vertical-align: middle;">
+        <a target="_blank" href="https://github.com/Pelmeni6"><img src="https://github.com/QuangquyNguyenvo/QuangquyNguyenvo/blob/main/.github/workflows/img/bocchi_emoji_3.png" alt="Profile Image" width="130"></a>
+      </td>
+    </tr>
+  </table>
+</div>

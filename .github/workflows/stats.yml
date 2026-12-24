@@ -1,49 +1,34 @@
-
-name: Update Profile Stats
+name: generate animation
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "0 */24 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: write
-
-concurrency:
-  group: update-profile-stats
-  cancel-in-progress: false
+  push:
+    branches:
+      - main
+      - master
 
 jobs:
-  update-stats:
+  generate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: generate github-contribution-grid-snake.svg
+        uses: Platane/snk/svg-only@v3
         with:
-          python-version: "3.12"
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Collect stats and update README
+      - name: push github-contribution-grid-snake.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
         env:
-          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
-          GITHUB_USERNAME: Pelmeni6
-          DAYS_WINDOW: "90"
-        run: |
-          python scripts/update_stats.py
-
-      - name: Commit and push README
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add README.md
-
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: update profile stats"
-            git push
-          else
-            echo "README is already up to date."
-          fi
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

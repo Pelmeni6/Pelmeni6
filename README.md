@@ -31,7 +31,6 @@
       <td style="vertical-align: middle;">
         <div>
           <a target="_blank" href="https://github.com/Pelmeni6"><img src="https://skillicons.dev/icons?i=github&perline=8" alt="GitHub"></a>
-          <a target="_blank" href="https://discord.com/users/1094555517122248825"><img src="https://skillicons.dev/icons?i=discord&perline=8" alt="Discord"></a>
         </div>
         <div>
           <a target="_blank" href="mailto:dadaon343@example.com"><img src="https://skillicons.dev/icons?i=gmail&perline=8" alt="Gmail"></a>

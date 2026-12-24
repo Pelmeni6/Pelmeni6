@@ -1,7 +1,7 @@
 ## 🔬 Programming Languages & Tools
 <p align="center">
   <a target="_blank" href="https://github.com/Pelmeni6">
-    <img src="https://skillicons.dev/icons?i=html,css,py,cpp,git,vscode,windows,ubuntu&perline=7" />
+    <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode,linux,latex" alt="Tech stack" />
   </a>
 </p>
 
@@ -24,25 +24,21 @@
   </a>
 </div>
 
-## 📫 Contact & Counter :3
+## 📫 Contact & Counter
 <div align="center">
   <table>
     <tr>
       <td style="vertical-align: middle;">
         <div>
           <a target="_blank" href="https://github.com/Pelmeni6"><img src="https://skillicons.dev/icons?i=github&perline=8" alt="GitHub"></a>
-          <a target="_blank" href="https://discord.com/users/ВАШ_DISCORD_ID"><img src="https://skillicons.dev/icons?i=discord&perline=8" alt="Discord"></a>
+          <a target="_blank" href="https://discord.com/users/1094555517122248825"><img src="https://skillicons.dev/icons?i=discord&perline=8" alt="Discord"></a>
         </div>
         <div>
-          <a target="_blank" href="mailto:ВАШ_EMAIL@example.com"><img src="https://skillicons.dev/icons?i=gmail&perline=8" alt="Gmail"></a>
-          <a target="_blank" href="https://linkedin.com/in/ВАШ_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin&perline=8" alt="LinkedIn"></a>
+          <a target="_blank" href="mailto:dadaon343@example.com"><img src="https://skillicons.dev/icons?i=gmail&perline=8" alt="Gmail"></a>
         </div>
       </td>
       <td style="vertical-align: middle; text-align: center;">
         <img width="320" src="https://count.getloli.com/get/@Pelmeni6?theme=rule34" alt="Visitor counter">
-      </td>
-      <td style="vertical-align: middle;">
-        <a target="_blank" href="https://github.com/Pelmeni6"><img src="https://github.com/QuangquyNguyenvo/QuangquyNguyenvo/blob/main/.github/workflows/img/bocchi_emoji_3.png" alt="Profile Image" width="130"></a>
       </td>
     </tr>
   </table>

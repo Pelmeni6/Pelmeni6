@@ -8,7 +8,7 @@
 ## **📊 Github Stats**
 <div align="center">
   <a target="_blank" href="https://github.com/Pelmeni6">
-    <img width="48%" src="https://streak-stats.demolab.com/?user=Pelmeni6&theme=react&hide_border=true&background=%230D1117"/>
+    <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
     <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Pelmeni6&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact"/>
   </a>
 </div>

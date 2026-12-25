@@ -12,7 +12,7 @@
     <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Pelmeni6&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact"/>
   </a>
 </div>
-
+ 
 ## 🍀 Github Commits
 <div align="center">
   <a target="_blank" href="https://github.com/Pelmeni6">

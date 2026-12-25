@@ -5,7 +5,7 @@ on:
     - cron: "0 3 * * *" # Run every day at 03:00
   push:
     paths:
-      - ".github/workflows/streak-stats.yml" # Run any time this file is modified
+      - ".github/workflows/streak_stats.yml" # Run any time this file is modified
   workflow_dispatch: # Run manually from the Actions tab
 
 jobs:
@@ -20,7 +20,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=default&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=dark&disable_animations=true
           path: profile/streak.svg
 
       - name: Commit streak stats
